@@ -1,0 +1,86 @@
+/* .consteiner{
+    width: 40px;
+    margin: 0 auto;
+}
+
+.img_container{
+    text-align: center;
+}
+
+.img{
+    display: none;
+    width: 470%;
+    margin-bottom: 10px;
+} */
+
+
+/* task 2 */
+
+html, body {
+    font-family: sans-serif;
+    height: 100%;
+    background-color: #6394ef;
+}
+
+.conteiner{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.to_do_conteiner{
+    width: 80%;
+    height: 60%;
+    background-color: #0b1174;
+    border-radius: 20px;
+    padding: 50px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.todo_title{
+    text-align: center;
+    color: white;
+    font-size: 30px;
+    padding-top: 10px;
+    
+}
+.todo_list{
+    display: flex;
+    justify-content: space-between;
+    
+}
+
+.todo_list input{
+    width: calc(100% - 80px);
+    height: 30px;
+    outline-color: #fff;
+}
+
+.todo_list button{
+    height: 36px;
+    border: none;
+    cursor: pointer;
+    color: #fff;
+    background-color: #ff0000;
+}
+
+.list_todo{
+    list-style-type: none;
+}
+
+.item_todo{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    color: #fff;
+}
+
+.item_todo button{
+    border: none;
+    border-radius: 5px;
+    background-color: yellow;
+    cursor: pointer;
+}
