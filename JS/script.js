@@ -114,26 +114,26 @@
 /////////////////////////////////////////
 //task 2
 
-// const btn = document.querySelector(".todo_list button")
-// const input = document.querySelector(".todo_list input")
-// const list = document.querySelector(".list_todo")
+const btn = document.querySelector(".todo_list button")
+const input = document.querySelector(".todo_list input")
+const list = document.querySelector(".list_todo")
 
 
 
-// btn.addEventListener("click", () => {
-//     const li = document.createElement("li");
-//     li.className = "item_todo";
-//     li.innerText = input.value;
-//     const deleteBtn = document.createElement("button");
-//     deleteBtn.innerText = "Delete";
-//     li.appendChild(deleteBtn);
-//     list.appendChild(li);
-//     input.value = "";
+btn.addEventListener("click", () => {
+    const li = document.createElement("li");
+    li.className = "item_todo";
+    li.innerText = input.value;
+    const deleteBtn = document.createElement("button");
+    deleteBtn.innerText = "Delete";
+    li.appendChild(deleteBtn);
+    list.appendChild(li);
+    input.value = "";
     
-//     deleteBtn.addEventListener("click", () => {
-//         list.removeChild(li);
-//     })
-// })
+    deleteBtn.addEventListener("click", () => {
+        list.removeChild(li);
+    })
+})
 
 
 //////////////////////////////////////////////////
